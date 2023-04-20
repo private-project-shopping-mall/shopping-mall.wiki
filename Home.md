@@ -1,5 +1,3 @@
-Welcome to the shopping-mall wiki!
-
 # 쇼핑몰 프로젝트
 
 개인 공부용 프로젝트 입니다.
